@@ -2,15 +2,15 @@
 
 ## Overview
 
-This section contains API testing activities performed as part of my QA Engineering learning and portfolio development.
+This section contains API testing activities performed as part of my independent QA Engineering portfolio development.
 
-The objective is to validate API functionality, request and response behavior, input validation, error handling, and consistency between the API and its underlying database.
+The objective is to evaluate API functionality, request and response behavior, input validation, error handling, and API integration with a PostgreSQL database.
 
 ## Testing Areas
 
 ### 1. Postman API Testing
 
-API testing using Postman to validate:
+API testing using Postman to evaluate:
 
 - HTTP methods and status codes
 - Request payloads
@@ -19,18 +19,30 @@ API testing using Postman to validate:
 - Negative and boundary scenarios
 - Automated assertions using Postman test scripts
 
-### 2. Database Validation
+Projects:
 
-Integration testing between the API and PostgreSQL database.
+- **Task Management API:** Postman testing of a Flask-based Task Management API, covering CRUD operations, negative and boundary scenarios, and database-related API behavior.
+- **User API:** JSONPlaceholder practice API testing covering GET and POST operations, including positive and negative scenarios.
 
-Validation includes:
+### 2. Database Validation and Integration Testing
+
+Integration testing exercises previously performed between the Task Management API and its PostgreSQL database.
+
+The testing covered:
 
 - API and database data consistency
-- Persistence of updated records
-- Record deletion
-- Invalid data handling
+- Update persistence
+- Delete persistence
+- Invalid API update handling
 - Database constraints
-- Transaction rollback and data integrity
+- Transaction rollback
+- Data integrity after failed operations
+
+The previous exercise recorded nine passed test cases with no failures.
+
+Seven test scenarios are currently documented in the portfolio. The original SQL queries and individual execution evidence are not included in the repository.
+
+Refer to `database-validation/integration-test-cases.md` and `database-validation/execution-report.md` for the documented scenarios and historical execution results.
 
 ## Project Structure
 
@@ -41,6 +53,9 @@ api-testing/
 │   ├── task-management-api/
 │   └── user-api/
 └── database-validation/
+    ├── README.md
+    ├── integration-test-cases.md
+    └── execution-report.md
 ```
 
 ## Tools and Technologies
@@ -55,6 +70,6 @@ api-testing/
 
 ## Documentation and Evidence
 
-Each testing project contains its own test cases, execution report, and supporting collection or evidence where applicable.
+Each testing project maintains its own documentation, including test cases, execution reports, and supporting collections or evidence where available.
 
-Execution results are documented separately from test design to distinguish planned coverage from tests that have actually been executed.
+Historical execution results are distinguished from currently available test evidence to maintain transparency and reproducibility.
