@@ -34,3 +34,7 @@ Thumbs.db
 # Temporary files
 *.log
 *.tmp
+
+# Allure
+allure-results/
+allure-report/
