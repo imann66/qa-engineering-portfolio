@@ -1,6 +1,6 @@
 # QA Engineering Portfolio
 
-A practical portfolio documenting my hands-on learning and experience in Software Quality Assurance, including manual testing, API and database testing, test automation, and security testing.
+A practical portfolio documenting my hands-on learning and project work in Software Quality Assurance, including manual testing, API and database testing, test automation, and security testing.
 
 ## Testing Disciplines
 
@@ -20,7 +20,7 @@ A practical portfolio documenting my hands-on learning and experience in Softwar
 - HTTP methods and status code validation
 - CRUD testing
 - SQL and PostgreSQL validation
-- API and database consistency testing
+- API and database integration testing
 
 **[Explore API Testing Portfolio](api-testing/README.md)**
 
@@ -32,6 +32,7 @@ A practical portfolio documenting my hands-on learning and experience in Softwar
 - Browser context isolation
 - UI login testing
 - API authorization testing
+- Allure test reporting
 
 **[Explore Playwright Automation](automation/playwright/)**
 
@@ -55,18 +56,22 @@ A practical portfolio documenting my hands-on learning and experience in Softwar
 - Python
 - Pytest
 - Playwright
+- Allure
 - Postman
 - PostgreSQL
 - SQL
 - Git and GitHub
+- Markdown
 
 ## Selected Automation Coverage
 
-The automation project includes test coverage for:
+The Playwright automation project includes test coverage for:
 
 - UI login scenarios, including valid, invalid, and locked-out users
 - Browser context isolation
 - API authorization, including access control between users and unauthenticated access
+
+Allure is used to generate test execution reports.
 
 Test results are documented separately within the relevant project materials. Counts are not combined here to avoid presenting results from different suites as a single execution.
 
@@ -85,17 +90,26 @@ Each area includes its own README, test cases, and execution report. Historical 
 ```text
 qa-engineering-portfolio/
 ├── manual-testing/
+│   ├── README.md
 │   ├── reports/
 │   └── sauce-demo/
-│       ├── bug-reports/
-│       └── test-cases/
+│       ├── README.md
+│       ├── test-plan.md
+│       ├── exploratory-testing.md
+│       ├── test-cases/
+│       └── bug-reports/
 ├── api-testing/
+│   ├── README.md
 │   ├── database-validation/
+│   │   ├── README.md
+│   │   ├── integration-test-cases.md
+│   │   └── execution-report.md
 │   └── postman/
 │       ├── task-management-api/
 │       └── user-api/
 ├── automation/
 │   └── playwright/
+│       ├── requirements.txt
 │       ├── app/
 │       ├── scripts/
 │       └── tests/
