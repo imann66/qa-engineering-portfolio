@@ -2,9 +2,11 @@
 
 ## Overview
 
-This project contains API tests for a Task Management API.
+This project contains API tests for a Flask-based Task Management API.
 
 The objective is to validate the task lifecycle, input validation, error handling, and API behavior when interacting with task resources.
+
+This project was developed as part of an independent QA Engineering portfolio.
 
 ## Test Scope
 
@@ -33,36 +35,65 @@ Validate how the API handles:
 
 ### Database Testing
 
-Validate API and database behavior, including:
+Validate API behavior related to database operations, including:
 
-- API and database data consistency
-- Persistence of updated records
-- Record deletion
-- Rejection of invalid updates
+- API response consistency when retrieving records
+- Successful record updates
+- Task creation and deletion
+- Rejection of invalid update requests
 
-## Tools
+## Tools and Technologies
 
 - Postman
 - REST API
 - HTTP
 - JSON
 - PostgreSQL
+- Flask
 
-## Collection
+## Postman Collection
 
-The Postman collection is maintained in this directory.
+The Postman collection is maintained in this directory:
 
-Collection variables:
+`Task Management API - QA Testing.postman_collection.json`
 
-| Variable  | Purpose                                     |
-| --------- | ------------------------------------------- |
-| `baseUrl` | Base URL of the Task Management API         |
-| `taskId`  | Dynamically stores the ID of a created task |
+### Collection Variables
+
+| Variable   | Purpose                                                              |
+| ---------- | -------------------------------------------------------------------- |
+| `baseUrl`  | Base URL of the Task Management API                                  |
+| `taskId`   | Dynamically stores the ID of a task created during the CRUD workflow |
+| `dbTaskId` | Dynamically stores the ID of a task created during database testing  |
 
 Set `baseUrl` in Postman before executing the requests.
 
-## Execution
+## Execution Results
 
-Refer to `execution-report.md` for execution status and results.
+**Execution Status: PASSED**
 
-Refer to `test-cases.md` for the test coverage.
+The collection was executed using Postman Collection Runner across two runs.
+
+| Test Area                                              | Requests | Assertions Passed |
+| ------------------------------------------------------ | -------: | ----------------: |
+| End-to-End CRUD Workflow and Negative & Boundary Tests |       13 |                30 |
+| Database Testing                                       |        5 |                12 |
+| **Total**                                              |   **18** |            **42** |
+
+- Failed assertions: 0
+- Runner errors: 0
+- Iterations: 1 per run
+
+### Execution Evidence
+
+**Functional, CRUD, Negative and Boundary Tests**
+
+[View Postman Functional Test Results](evidence/postman-functional-tests.png)
+
+**Database Testing**
+
+[View Postman Database Test Results](evidence/postman-database-tests.png)
+
+## Project Documentation
+
+- [Test Cases](test-cases.md) – Detailed test scenarios and expected results.
+- [Execution Report](execution-report.md) – Execution environment, metrics, observations, and conclusion.
